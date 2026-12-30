@@ -1,7 +1,5 @@
 # Lösung zu Übung 1: Business Case
 
-> Für die Trainerin oder den Trainer. Erst nach der Übung ausgeben.
-
 ## Aufgabe 1
 
 | Größe | Ergebnis | Rechnung |
